@@ -295,8 +295,8 @@ class SevenZipTarget(base.MakeTarget):
 
     def prepare_source(self, state: BuildState):
         state.download_source(
-            'https://7-zip.org/a/7z2602-src.tar.xz',
-            'cf967c98bca02a4b8b16375f441825a8e141362f14be1969bbec8e1ca0bff9dd')
+            'https://github.com/ip7z/7zip/releases/download/26.03/7z2603-src.tar.xz',
+            '9cbde5099c6deb73691b0579063da5827522ccbbcba3f0020fd04e8c8c16c0d4')
 
     def detect(self, state: BuildState) -> bool:
         return state.has_source_file('CPP/7zip/cmpl_mac_arm64.mak')
